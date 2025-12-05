@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="parametrsiz()">ok</button>
+    <script>
+        function parametrsiz() { // qiymat qaytarmaydigan, parametrsiz funksiya
+            alert("parametrsiz")
+        }
+        let raqam = 5
+        alert("raqam ishga tushdi")
+        parametrsiz()
+        /////////////////////////////////////////////////////////////////
+
+        function parametrli(kun, yil) { // parametrli, qiymat qaytarmaydigan
+            alert(kun * yil)
+        }
+        parametrli(8, 2)
+        /////////////////////////////////////////////////////////////////
+
+        function qiymatli() { // parametrsiz, qiymat qaytaradigan
+            return 5
+        }
+        let son = qiymatli()
+        alert(son)
+        /////////////////////////////////////////////////////////////////
+
+        function kub(raqam) { // parametrli, qiymat qaytaradigan
+            return raqam * raqam * raqam
+        }
+        let aytilganSon = kub(3)
+        alert(aytilganSon)
+    </script>
+</body>
+
+</html>
